@@ -1,0 +1,72 @@
+.footer {
+  background: var(--bg-dark);
+  border-top: 1px solid var(--gold-dim);
+  padding: 32px 40px;
+  margin-top: auto;
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer-columns {
+  display: flex;
+  gap: 64px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.footer-col h4 {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+  color: var(--gold);
+}
+
+.footer-col a {
+  font-size: 12px;
+  color: var(--gray-light);
+  opacity: 0.75;
+  transition: opacity 0.2s, color 0.2s;
+}
+
+.footer-col a:hover {
+  opacity: 1;
+  color: var(--gold-hover);
+}
+
+.fpw-footer-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid var(--gold);
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+.fpw-footer-sub {
+  font-family: var(--font-display);
+  font-size: 8px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  color: var(--gold-dim);
+}
+
+.fpw-footer-main {
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 3px;
+  color: var(--gold);
+}

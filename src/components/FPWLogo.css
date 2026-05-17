@@ -1,0 +1,43 @@
+.fpw-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  user-select: none;
+}
+
+.fpw-logo-sub {
+  font-family: var(--font-display);
+  font-style: italic;
+  letter-spacing: 3px;
+  font-weight: 500;
+  color: var(--gray-light);
+}
+
+.fpw-logo-main {
+  display: flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.fpw-bracket {
+  color: #fff;
+}
+
+.fpw-letters {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.fpw-logo--large .fpw-logo-sub { font-size: 16px; }
+.fpw-logo--large .fpw-logo-main { font-size: 80px; gap: 2px; }
+.fpw-logo--large .fpw-bracket { font-size: 88px; }
+
+.fpw-logo--medium .fpw-logo-sub { font-size: 11px; }
+.fpw-logo--medium .fpw-logo-main { font-size: 52px; gap: 2px; }
+.fpw-logo--medium .fpw-bracket { font-size: 58px; }
+
+.fpw-logo--small .fpw-logo-sub { font-size: 7px; letter-spacing: 2px; }
+.fpw-logo--small .fpw-logo-main { font-size: 30px; gap: 1px; }
+.fpw-logo--small .fpw-bracket { font-size: 34px; }

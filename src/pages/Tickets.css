@@ -1,0 +1,244 @@
+.tickets-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.tickets-content {
+  flex: 1;
+  padding: 100px 40px 60px;
+  background: radial-gradient(ellipse at top, #1a1a1a 0%, var(--bg-darker) 60%);
+}
+
+.tickets-heading {
+  font-family: var(--font-display);
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  color: var(--gold);
+  text-align: center;
+  margin-bottom: 24px;
+  text-shadow: 0 0 40px rgba(212,175,55,0.25);
+}
+
+.tickets-filter-bar {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+  padding: 16px 24px;
+  background: rgba(20,20,20,0.7);
+  border-radius: 10px;
+  border: 1px solid var(--gray-dark);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.filter-group label {
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--gold-dim);
+}
+
+.filter-group select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--gray-dark);
+  background: #111;
+  color: var(--white);
+  font-size: 13px;
+  min-width: 140px;
+  outline: none;
+  transition: border-color 0.25s;
+}
+
+.filter-group select:focus {
+  border-color: var(--gold);
+}
+
+.filter-search-btn {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--gray-dark);
+  background: var(--gold);
+  color: #000;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.25s;
+}
+
+.filter-search-btn:hover {
+  background: var(--gold-hover);
+}
+
+.events-subtitle {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.event-card {
+  background: rgba(20,20,20,0.85);
+  border: 1px solid var(--gray-dark);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.3s, transform 0.3s;
+}
+
+.event-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+
+.event-card-body {
+  padding: 16px;
+}
+
+.event-card-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--white);
+}
+
+.event-card-date {
+  font-size: 13px;
+  color: var(--gold-dim);
+  margin-top: 4px;
+}
+
+.event-card-location {
+  font-size: 12px;
+  color: var(--gray);
+  margin-top: 2px;
+}
+
+.btn-book {
+  margin-top: 12px;
+  padding: 8px 20px;
+  background: var(--gold);
+  color: #000;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 2px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.25s;
+}
+
+.btn-book:hover {
+  background: var(--gold-hover);
+}
+
+.priority-section {
+  margin-top: 12px;
+}
+
+.priority-header h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+
+.priority-carousel-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.priority-carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 8px;
+}
+
+.priority-carousel::-webkit-scrollbar {
+  height: 4px;
+}
+
+.priority-carousel::-webkit-scrollbar-thumb {
+  background: var(--gold-dim);
+  border-radius: 4px;
+}
+
+.priority-card {
+  flex-shrink: 0;
+  width: 220px;
+  border: 1px solid var(--gray-dark);
+  border-radius: 10px;
+  overflow: hidden;
+  background: rgba(20,20,20,0.85);
+  transition: border-color 0.3s, transform 0.3s;
+}
+
+.priority-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+
+.priority-card-info {
+  padding: 12px;
+}
+
+.priority-card-info h4 {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--white);
+}
+
+.priority-card-info p {
+  font-size: 12px;
+  color: var(--gold-dim);
+  margin-top: 2px;
+}
+
+.pkg-arrow {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--gray-dark);
+  background: rgba(20,20,20,0.85);
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.25s, border-color 0.25s;
+}
+
+.pkg-arrow:hover {
+  background: var(--gold);
+  color: #000;
+  border-color: var(--gold);
+}
